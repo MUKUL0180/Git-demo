@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Curriculum</title>
+</head>
+<body>
+    <h1 style="text-align: center;"> B.Tech Electronics & Communication - Course Curriculum</h1>
+     <p style="text-align: center;">
+        <b>Session:</b> 2025-2029 &copy; ABES Engineering College Ghaziabad
+     </p>
+     <hr>
+     <h2> Introduction</h2>
+     <p>The <b>Bachelor of Technology in Electronics & Communication</b> is designed to provide students with strong foundations
+ in computer science, software engineering, and <u>emerging technologies</u></p>    
+<h2> Semester 1 Subjects (Ordered List)</h2>
+ <ol>
+    <li> Mathematics-I</li>
+    <li>Physics</li>
+    <li> Basic Electrical Engineering</li>
+    <li> Programming in C</li>
+    <li> Engineering Drawing</li>
+    <li>Web Designing Workshop-1</li>
+    <li> Essential of AI</li>
+    </ol>
+ <h2> Programming Languages Covered (Unordered List)</h2>    
+  <ul>
+    <li>C</li>
+    <li>C++</li>
+    <li>Java</li>
+    <li>Python</li>
+    <li>JavaScript</li>
+  </ul>
+  <h2> Key Terms (Description List)</h2>
+  <p><b>AI</b>- Artificial Intelligence, the study of intelligent machines.</p>
+<p><b>DBMS</b>-- Database Management System, software to handle d
